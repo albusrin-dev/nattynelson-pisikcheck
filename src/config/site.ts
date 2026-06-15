@@ -45,6 +45,18 @@ export const siteConfig = {
       price: 999,
       badge: "BESTSELLER",
     },
+    {
+      id: "p1",
+      type: "simple",
+      name: "Workout Program",
+      tagline: "Train like Natty Nelson",
+      description:
+        "A structured hypertrophy program focused on building a strong, aesthetic physique. Proven methods, real results.",
+      image:
+        "https://images.unsplash.com/photo-1558611848-73f7eb4001ab?auto=format&fit=crop&w=900&q=80",
+      price: 999,
+      badge: "BESTSELLER",
+    },
 
     {
       id: "p2",
