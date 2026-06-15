@@ -34,14 +34,14 @@ export const siteConfig = {
 
   products: [
     {
-      id: "p1",
+      id: "p6",
       type: "simple",
-      name: "Workout Program",
-      tagline: "Train like Natty Nelson",
+      name: "Pisik Check Cap",
+      tagline: "Lorem epsum",
       description:
-        "A structured hypertrophy program focused on building a strong, aesthetic physique. Proven methods, real results.",
+        "Lorem epsum",
       image:
-        "https://images.unsplash.com/photo-1558611848-73f7eb4001ab?auto=format&fit=crop&w=900&q=80",
+        "/images/cap.png",
       price: 999,
       badge: "BESTSELLER",
     },
