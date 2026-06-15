@@ -45,6 +45,32 @@ export const siteConfig = {
       price: 999,
       badge: "BESTSELLER",
     },
+    
+    {
+      id: "p7",
+      type: "apparel",
+      name: "Pisik Check Sando",
+      tagline: "Train hard. Stay natural.",
+      description:
+        "Lorem epsum",
+      image:
+        "/images/sando-shirt.jpeg",
+      price: 899,
+      sizes: ["S", "M", "L", "XL"],
+    },
+
+    {
+      id: "p8",
+      type: "supplement",
+      name: "Creatine Monohydrate",
+      tagline: "Strength. Power. Recovery.",
+      description:
+        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
+      image:
+        "/images/peanut-butter.jpg",
+      pricePerGram: 1.5,
+      gramOptions: [100, 300, 500],
+    },
     {
       id: "p1",
       type: "simple",
