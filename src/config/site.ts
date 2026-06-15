@@ -16,7 +16,7 @@ export const siteConfig = {
       "No shortcuts. No fake natty. Just real training, real discipline, and real results. Follow a system designed to transform your body.",
     cta: { label: "Transform Your Physique", href: "#shop" },
     image:
-      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=80",
+      "/images/natty-nelson.jpg",
   },
 
   cta: {
@@ -62,12 +62,61 @@ export const siteConfig = {
     {
       id: "p8",
       type: "supplement",
-      name: "Creatine Monohydrate",
+      name: "Peanut Butter",
       tagline: "Strength. Power. Recovery.",
       description:
         "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
       image:
         "/images/peanut-butter.jpg",
+      pricePerGram: 1.5,
+      gramOptions: [100, 300, 500],
+    },
+    {
+      id: "p9",
+      type: "simple",
+      name: "Tumbler",
+      tagline: "Lorem Epsum",
+      description:
+        "Lorem epsum",
+      image:
+        "/images/tumbler.jpg",
+      price: 999,
+      badge: "BESTSELLER",
+    },
+
+        {
+      id: "p10",
+      type: "supplement",
+      name: "Protien Mass",
+      tagline: "Strength. Power. Recovery.",
+      description:
+        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
+      image:
+        "/images/protien-mass.jpg",
+      pricePerGram: 1.5,
+      gramOptions: [100, 300, 500],
+    },
+        {
+      id: "p11",
+      type: "supplement",
+      name: "Pro Matrix",
+      tagline: "Strength. Power. Recovery.",
+      description:
+        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
+      image:
+        "/images/promatrix-protien.jpg",
+      pricePerGram: 1.5,
+      gramOptions: [100, 300, 500],
+    },
+        {
+      id: "p12",
+      type: "supplement",
+      name: "Whey Protien",
+      tagline: "Strength. Power. Recovery.",
+      description:
+        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
+      image:
+        "/images/whey-protien.jpg",
       pricePerGram: 1.5,
       gramOptions: [100, 300, 500],
     },
