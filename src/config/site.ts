@@ -128,7 +128,7 @@ export const siteConfig = {
       description:
         "A structured hypertrophy program focused on building a strong, aesthetic physique. Proven methods, real results.",
       image:
-        "https://images.unsplash.com/photo-1558611848-73f7eb4001ab?auto=format&fit=crop&w=900&q=80",
+        "/images/workout-program.png",
       price: 999,
       badge: "BESTSELLER",
     },
@@ -141,7 +141,7 @@ export const siteConfig = {
       description:
         "Step-by-step nutrition system to help you gain muscle or cut fat without guessing.",
       image:
-        "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80",
+        "/images/nutrition-plan.png",
       price: 799,
     },
 
@@ -156,19 +156,6 @@ export const siteConfig = {
         "/images/one-on-one.png",
       price: 1499,
       badge: "LIMITED",
-    },
-
-    {
-      id: "p4",
-      type: "apparel",
-      name: "Natty Nelson Gym Tee",
-      tagline: "Train hard. Stay natural.",
-      description:
-        "Premium gym shirt built for performance and style. Designed for lifters who take it seriously.",
-      image:
-        "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=80",
-      price: 899,
-      sizes: ["S", "M", "L", "XL"],
     },
 
     {
