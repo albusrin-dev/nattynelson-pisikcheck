@@ -3,16 +3,25 @@ import { siteConfig } from "@/config/site";
 
 export default function CTA() {
   const { cta } = siteConfig;
+
   return (
-    <section className="mx-auto my-20 max-w-5xl rounded-2xl border border-neon/30 bg-surface px-6 py-14 text-center shadow-neon">
-      <h2 className="font-display text-4xl tracking-wide text-white sm:text-5xl">{cta.title}</h2>
-      <p className="mx-auto mt-4 max-w-2xl text-muted">{cta.subtitle}</p>
+    <section className="mx-auto my-24 max-w-5xl rounded-2xl border border-white/10 bg-surface px-6 py-16 text-center shadow-glow">
+
+      <h2 className="font-display text-4xl tracking-wide text-white sm:text-5xl">
+        {cta.title}
+      </h2>
+
+      <p className="mx-auto mt-4 max-w-2xl text-muted">
+        {cta.subtitle}
+      </p>
+
       <Link
         href={cta.button.href}
-        className="mt-8 inline-flex h-12 items-center justify-center rounded-md bg-neon px-8 text-sm font-bold uppercase tracking-wide text-bg hover:bg-neonDim"
+        className="mt-10 inline-flex h-14 items-center justify-center rounded-md bg-primary px-10 text-sm font-bold uppercase tracking-wide text-white transition hover:bg-primaryDark shadow-glow"
       >
         {cta.button.label}
       </Link>
+
     </section>
   );
 }
