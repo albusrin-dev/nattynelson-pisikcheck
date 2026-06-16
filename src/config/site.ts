@@ -10,19 +10,18 @@ export const siteConfig = {
   },
 
   hero: {
-    eyebrow: "384K+ FOLLOWERS BRAND",
-    title: "Build a Physique That Demands Respect",
+    eyebrow: "384K+ ATHLETES TRUST THE SYSTEM",
+    title: "Build a Physique That Commands Respect",
     subtitle:
-      "No shortcuts. No fake natty. Just real training, real discipline, and real results. Follow a system designed to transform your body.",
-    cta: { label: "Transform Your Physique", href: "#shop" },
-    image:
-      "/images/natty-nelson.jpg",
+      "No shortcuts. No fake natty. Just proven training, disciplined nutrition, and a system designed for real transformation.",
+    cta: { label: "Start Your Transformation", href: "#shop" },
+    image: "/images/natty-nelson.jpg",
   },
 
   cta: {
-    title: "Start Your Transformation Today",
+    title: "Stop Guessing. Start Building.",
     subtitle:
-      "Programs, supplements, and gear built for serious lifters who want real results.",
+      "Programs, gear, and supplements built for serious lifters who want real, measurable results.",
     button: { label: "Browse Shop", href: "#shop" },
   },
 
@@ -37,24 +36,22 @@ export const siteConfig = {
       id: "p6",
       type: "simple",
       name: "Pisik Check Cap",
-      tagline: "Lorem epsum",
+      tagline: "Minimal look. Maximum identity.",
       description:
-        "Lorem epsum",
-      image:
-        "/images/cap.png",
+        "Clean, structured cap designed for lifters who represent discipline inside and outside the gym.",
+      image: "/images/cap.png",
       price: 999,
       badge: "BESTSELLER",
     },
-    
+
     {
       id: "p7",
       type: "apparel",
       name: "Pisik Check Sando",
-      tagline: "Train hard. Stay natural.",
+      tagline: "Built to train. Designed to stand out.",
       description:
-        "Lorem epsum",
-      image:
-        "/images/sando-shirt.jpeg",
+        "Breathable training sando with an athletic cut to highlight your physique. Built for hard sessions.",
+      image: "/images/sando-shirt.jpeg",
       price: 899,
       sizes: ["S", "M", "L", "XL"],
     },
@@ -62,73 +59,71 @@ export const siteConfig = {
     {
       id: "p8",
       type: "supplement",
-      name: "Peanut Butter",
-      tagline: "Strength. Power. Recovery.",
+      name: "Peanut Butter (High Protein)",
+      tagline: "Clean calories. Real fuel.",
       description:
-        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
-      image:
-        "/images/peanut-butter.jpg",
+        "High-protein peanut butter for clean bulking and sustained energy. No unnecessary fillers.",
+      image: "/images/peanut-butter.jpg",
       pricePerGram: 1.5,
       gramOptions: [100, 300, 500],
     },
+
     {
       id: "p9",
       type: "simple",
-      name: "Tumbler",
-      tagline: "Lorem Epsum",
+      name: "Pisik Check Tumbler",
+      tagline: "Stay fueled. Stay locked in.",
       description:
-        "Lorem epsum",
-      image:
-        "/images/tumbler.jpg",
+        "Durable, gym-ready tumbler to keep your hydration consistent during every session.",
+      image: "/images/tumbler.jpg",
       price: 999,
       badge: "BESTSELLER",
     },
 
-        {
+    {
       id: "p10",
       type: "supplement",
-      name: "Protien Mass",
-      tagline: "Strength. Power. Recovery.",
+      name: "Protein Mass Gainer",
+      tagline: "Size. Strength. Recovery.",
       description:
-        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
-      image:
-        "/images/protien-mass.jpg",
+        "Calorie-dense mass gainer designed to help you build size faster while supporting recovery.",
+      image: "/images/protien-mass.jpg",
       pricePerGram: 1.5,
       gramOptions: [100, 300, 500],
     },
-        {
+
+    {
       id: "p11",
       type: "supplement",
-      name: "Pro Matrix",
-      tagline: "Strength. Power. Recovery.",
+      name: "Pro Matrix Whey Blend",
+      tagline: "Sustain muscle growth.",
       description:
-        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
-      image:
-        "/images/promatrix-protien.jpg",
+        "Multi-source protein blend for sustained release and better muscle recovery.",
+      image: "/images/promatrix-protien.jpg",
       pricePerGram: 1.5,
       gramOptions: [100, 300, 500],
     },
-        {
+
+    {
       id: "p12",
       type: "supplement",
-      name: "Whey Protien",
-      tagline: "Strength. Power. Recovery.",
+      name: "Whey Protein Isolate",
+      tagline: "Pure protein. No compromise.",
       description:
-        "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
-      image:
-        "/images/whey-protien.jpg",
+        "Fast-absorbing whey isolate to support lean muscle growth and post-workout recovery.",
+      image: "/images/whey-protien.jpg",
       pricePerGram: 1.5,
       gramOptions: [100, 300, 500],
     },
+
     {
       id: "p1",
       type: "simple",
       name: "Workout Program",
-      tagline: "Train like Natty Nelson",
+      tagline: "Train with structure. Build with intent.",
       description:
-        "A structured hypertrophy program focused on building a strong, aesthetic physique. Proven methods, real results.",
-      image:
-        "/images/workout-program.png",
+        "A complete hypertrophy system focused on strength, aesthetics, and progressive overload.",
+      image: "/images/workout-program.png",
       price: 999,
       badge: "BESTSELLER",
     },
@@ -137,11 +132,10 @@ export const siteConfig = {
       id: "p2",
       type: "simple",
       name: "Nutrition Plan",
-      tagline: "Eat for growth",
+      tagline: "Eat with purpose.",
       description:
-        "Step-by-step nutrition system to help you gain muscle or cut fat without guessing.",
-      image:
-        "/images/nutrition-plan.png",
+        "Step-by-step nutrition system for bulking or cutting—no guessing, just execution.",
+      image: "/images/nutrition-plan.png",
       price: 799,
     },
 
@@ -149,11 +143,10 @@ export const siteConfig = {
       id: "p3",
       type: "simple",
       name: "1-on-1 Coaching",
-      tagline: "Direct access to Natty Nelson",
+      tagline: "Direct guidance. Real accountability.",
       description:
-        "Personalized coaching, weekly check-ins, and direct guidance to maximize your transformation.",
-      image:
-        "/images/one-on-one.png",
+        "Personalized coaching with weekly check-ins, adjustments, and direct access for maximum results.",
+      image: "/images/one-on-one.png",
       price: 1499,
       badge: "LIMITED",
     },
@@ -162,7 +155,7 @@ export const siteConfig = {
       id: "p5",
       type: "supplement",
       name: "Creatine Monohydrate",
-      tagline: "Strength. Power. Recovery.",
+      tagline: "Strength. Power. Performance.",
       description:
         "Pure creatine monohydrate to increase strength, endurance, and muscle volume.",
       image:
