@@ -153,7 +153,7 @@ export const siteConfig = {
       description:
         "Personalized coaching, weekly check-ins, and direct guidance to maximize your transformation.",
       image:
-        "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=80",
+        "/images/one-on-one.png",
       price: 1499,
       badge: "LIMITED",
     },
